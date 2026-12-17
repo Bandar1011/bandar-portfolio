@@ -7,8 +7,8 @@ interface Props {
 
 const { item } = Astro.props;
 const range = item.end
-  ? `${item.start} →${item.end}`
-  : `${item.start} →Present`;
+  ? `${item.start} → ${item.end}`
+  : `${item.start} → Present`;
 ---
 
 <article class="py-6 rule-soft-b">
