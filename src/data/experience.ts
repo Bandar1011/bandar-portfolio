@@ -10,13 +10,22 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
-    start: "03/2026",
+    start: "10/2026",
     end: null,
+    role: "Founder & Engineer",
+    company: "Mohla",
+    summary:
+      "Built and launched Mohla, an iOS app that helps people cut back on screen time. I used Apple’s Screen Time APIs to build scheduled app blocking, daily limits, and focus sessions. Mohla has over 2,000 downloads and reached the top 85 in Productivity on the App Store.",
+    href: "https://mohla.download/",
+  },
+  {
+    start: "03/2026",
+    end: "10/2026",
     role: "Founder & Engineer",
     company: "Resume AI",
     location: "Remote",
     summary:
-      "Co-founded and shipped an AI résumé SaaS. It has 6,000+ users. Built the full stack including auth, database, and AI workflows, and grew my personal TikTok to 7,000 followers and 700K monthly views promoting the product.",
+      "Co-founded and shipped an AI résumé builder that reached 6,000+ users. Built the full stack including auth, database, and AI workflows, and grew my personal TikTok to 7,000 followers and 700K monthly views promoting the product.",
     href: "https://resumeai.guru",
   },
   {
